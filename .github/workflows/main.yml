@@ -20,4 +20,4 @@ jobs:
         with:
           node-version: 22                 # 2. Una versión de Node 20 o más reciente
       - name: Pruebas unitarias
-        run: node -test                           # 3. El mismo comando con el que corres las pruebas en tu equipo
+        run: node --test                           # 3. El mismo comando con el que corres las pruebas en tu equipo
